@@ -30,26 +30,26 @@ Watch the WordPress plugin in action:
 
 Turn your store's activity into email and text message automations that run on their own. When WooCommerce is active and your account is connected, checkouts and orders start DailyStory's built-in store [automation triggers](https://docs.dailystory.com/article/pffq9y943p-autopilot-triggers#when_cart_abandoned) the moment they happen:
 
-* **When cart abandoned** when a shopper starts checkout, including guests who have only typed their email
-* **When cart is purchased** when an order is placed, including bank-transfer orders awaiting payment
-* **When order is shipped** when an order is marked completed
-* **When payment is declined** when a payment fails
+- **When cart abandoned** when a shopper starts checkout, including guests who have only typed their email
+- **When cart is purchased** when an order is placed, including bank-transfer orders awaiting payment
+- **When order is shipped** when an order is marked completed
+- **When payment is declined** when a payment fails
 
 Each trigger starts once per order, and the events come from your server, so ad blockers and closed tabs don't lose them.
 
 **Automations you can build**
 
-* **Abandoned cart recovery.** Wait an hour, send a reminder email or text, then follow up with an offer. Set the automation's [exit goal](https://docs.dailystory.com/article/xrhcd8830x-daily-story-autopilot-guide#exit_an_automation_when_a_goal_is_achieved) to **When a cart is purchased** so anyone who buys stops getting reminders. See the [abandoned cart guide](https://docs.dailystory.com/article/q0pgudbzsg-abandoned-cart-campaign).
-* **Order thank-you and onboarding** on **When cart is purchased**: a thank-you text, how-to tips, or a welcome series for first-time buyers.
-* **Review requests and cross-sells** on **When order is shipped**: ask for a review a few days after delivery, then suggest related products.
-* **Failed payment follow-up** on **When payment is declined**: a quick nudge to try another card.
-* **Browse abandonment and win-back.** Product views, add to cart and cart changes arrive as events (`woocommerce_product_viewed`, `woocommerce_added_to_cart`, `woocommerce_cart_updated`) for segments and custom automations, such as "viewed a product twice but didn't buy" or "hasn't ordered in 60 days".
+- **Abandoned cart recovery.** Wait an hour, send a reminder email or text, then follow up with an offer. Set the automation's [exit goal](https://docs.dailystory.com/article/xrhcd8830x-daily-story-autopilot-guide#exit_an_automation_when_a_goal_is_achieved) to **When a cart is purchased** so anyone who buys stops getting reminders. See the [abandoned cart guide](https://docs.dailystory.com/article/q0pgudbzsg-abandoned-cart-campaign).
+- **Order thank-you and onboarding** on **When cart is purchased**: a thank-you text, how-to tips, or a welcome series for first-time buyers.
+- **Review requests and cross-sells** on **When order is shipped**: ask for a review a few days after delivery, then suggest related products.
+- **Failed payment follow-up** on **When payment is declined**: a quick nudge to try another card.
+- **Browse abandonment and win-back.** Product views, add to cart and cart changes arrive as events (`woocommerce_product_viewed`, `woocommerce_added_to_cart`, `woocommerce_cart_updated`) for segments and custom automations, such as "viewed a product twice but didn't buy" or "hasn't ordered in 60 days".
 
 **Abandoned cart emails that show the cart.** The **Woo Products** email block shows each shopper their own cart (products, images, quantities and prices, formatted the way your store shows them), even when they left before an order was created. Its **Complete your order** button is a recovery link that rebuilds the cart in any browser, so it works when the shopper opens the email on another device. Recovery links last 30 days.
 
 **Know what your marketing earns.** Completed orders are recorded as a [conversion](https://docs.dailystory.com/article/conversion-funnels), so revenue is credited to the email, text or popup that drove it.
 
-**Add DailyStory's WooCommerce integration** for the full picture. It syncs your customers, order history and [purchase history](https://docs.dailystory.com/article/8jpx3fj1r4-integrations-woocommerce#purchase_history) into DailyStory for segments like "bought X in the last 30 days" or "spent more than $100", and adds the [Woo Products email block](https://docs.dailystory.com/article/8jpx3fj1r4-integrations-woocommerce#woo_products_email_widget) to the email designer. See [WooCommerce Integration](https://docs.dailystory.com/article/8jpx3fj1r4-integrations-woocommerce).
+**Add DailyStory's WooCommerce integration** for the full picture. Explore everything included in our [WooCommerce email and SMS marketing integration](https://www.dailystory.com/integrations/woocommerce/), or follow the [technical setup documentation](https://docs.dailystory.com/article/8jpx3fj1r4-integrations-woocommerce) to sync your customers, order history, and [purchase history](https://docs.dailystory.com/article/8jpx3fj1r4-integrations-woocommerce#purchase_history) into DailyStory for segments like "bought X in the last 30 days" or "spent more than $100", and add the [Woo Products email block](https://docs.dailystory.com/article/8jpx3fj1r4-integrations-woocommerce#woo_products_email_widget) to the email designer.
 
 Store tracking is on by default and can be turned off on the settings page. The plugin is compatible with WooCommerce High-Performance Order Storage (HPOS).
 
@@ -104,7 +104,7 @@ See our [WordPress setup guide](https://docs.dailystory.com/article/qfl7mox9nn-i
 ## Frequently Asked Questions
 
 ### Do I need a DailyStory account?
-Yes. The plugin connects your site to DailyStory, where you design your popups, forms and automations. [Start for free](https://dailystory.com/pricing/).
+Yes. The plugin connects your site to DailyStory, where you design your popups, forms and automations. [Start for free](https://www.dailystory.com/pricing/).
 
 ### What are the requirements?
 WordPress 5.0 or later and PHP 7.2 or later. The plugin is tested up to WordPress 7.1.
